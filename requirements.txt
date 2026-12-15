@@ -1,4 +1,4 @@
 meerax[llm]==1.10.4
-scikit-learn==1.9.0
+scikit-learn==1.10.0
 gensim==4.4.0
 scipy==1.18.1
